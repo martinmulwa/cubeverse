@@ -1,0 +1,1400 @@
+The previous response adds an important dimension to the project: this shouldn't simply be a Rubik's Cube solver with a 3D model. It should be an **immersive, interactive digital invention** that combines the qualities of a premium 3D game, an educational platform, a puzzle simulator and a genuinely useful learning tool.
+
+I would approach this as a complete product-development brief rather than merely improving the original prompt.
+
+The objective is to get Google AI Studio to build something that feels like a professionally developed product, with exceptional 3D graphics, accurate cube mechanics, structured teaching, meaningful progression and a polished interface.
+
+One important distinction: I can research the references and prepare the complete implementation prompt here, but I cannot directly execute it inside your Google AI Studio account. The prompt below is designed to instruct its coding agent to research, implement, test and refine the actual application rather than just produce a visual prototype.
+
+## **1. Research findings and design direction**
+
+I reviewed the accessible MotionSites catalogue, its 3D and interactive category, representative designs, and Viktor Oddy's accessible posts. I also examined established Rubik's Cube learning resources.
+
+There is a particularly useful design philosophy emerging from the references.
+
+### **What makes the MotionSites approach interesting**
+
+MotionSites describes its catalogue as a collection of complete AI prompts and corresponding code, with dedicated categories for 3D, WebGL, interactive experiences, cinematic presentations and scroll animations.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://motionsites.ai\&sz=32)
+
+Official Website+1
+
+
+
+Some particularly relevant examples:
+
+[Future Marine - Elevate the digital experience on board next-generation yachts](https://images.openai.com/static-rsc-4/FU3XTNt51hkfz_2t1jqPt2GGgMqNLhAjJeHJRP70a_eZgLTk-DrHXkwS4BoqpxtgPBoA7Ni_wehOOWN19pHtuY1GuxMEDbHMDSwzLth6ELGXdNfUC9hv7lEibpYfJEh5e3BRasbqxcvMFUuBRrM08UFDY7WnQRlHCoJY2R-nLuM?purpose=inline)
+
+**Maren Asteria**
+
+A 360-degree interactive 3D environment, with explorable decks and interior spaces. The lesson here is to make the central object genuinely explorable, not just decorative.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://motionsites.ai\&sz=32)
+
+MotionSites.ai
+
+
+
+[Visualisation of the brain - Awwwards](https://images.openai.com/static-rsc-4/RoZmiiwaCZdA8V-FznIWrRWAPc-MTAfvRABO4qetInX17qbglZg8yBqiNIL4JFbS_eRvvp63rj-bWqGh7NdeNRc2p3L6KJWGkXA496Srgm3-lebsKYktXUwSyQWV1Y5H01US0sRAvbXGc-vsvTdjvtYXbDIBH7Xl302K9veaUBE?purpose=inline)
+
+**Neural Studio**
+
+A sculptural 3D object that transforms as the visitor scrolls. This suggests using motion to communicate learning stages and concepts.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://motionsites.ai\&sz=32)
+
+MotionSites.ai
+
+
+
+[Awwwards - Website Awards - Best Web Design Trends](https://images.openai.com/static-rsc-4/MkOqeuf_MktlFPWPulmsnGSC_nYpUnq-RE5sHkd76PTN3TiI-_zTV9PteP8A5bd8FHw-ZSv93UPoDiE7Vl-cIGWZNNwuAUc8EAorITRUTm1WmQ7eqAx5PN4Vjw1qgW4x2OmS3dsd0du0zFxF-vFcvbkAdqfNpSpiOXti2IvBBLI?purpose=inline)
+
+**Coffee Spiral**
+
+A product experience built around a continuous animated sequence. The equivalent for the cube would be beautifully choreographed demonstrations of moves and algorithms.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://motionsites.ai\&sz=32)
+
+MotionSites.ai
+
+
+
+[Interactive Shoe Viewer: Realtime Applications Made in Unreal Engine](https://images.openai.com/static-rsc-4/_u0MQlZ1Ow5a-ZzOL8bMzI_Dcn8Z5HB30BQYEIqJd8EwM0kfIpEkZdeJ3FNo0gnVSf-DIlnbwmF-QXb54bzGm2pJc0-TxiropSFUyW9kvUy4-0ojKlZqfhvsy8puxc4gnaf8SINVG4qPfSS1e1M9nSC05XqBWCd-wzJYnxBsYO8?purpose=inline)
+
+**Exploded Sneaker Slider**
+
+An object separates into its constituent layers. This is an excellent inspiration for an exploded-view cube anatomy lesson.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://motionsites.ai\&sz=32)
+
+MotionSites.ai
+
+
+
+[OpenAI showcase - Abyssal](https://images.openai.com/static-rsc-4/giQDuJVMvkq0zqdeUwv1DgzB-m0B83l5jsiRVpVeb07wD8pUUIzEVd_hiI-vYUJr5zb_6j74h-r_dLRpLXpn0fFXso83tag4KG2QigWGtsX568PnPnoE-_5E3np2yMIcGAqYJ7nDBUEcH8VlnGLRXODc38Zyr8yRMDvV4Dt2qvA?purpose=inline)
+
+**Abyssal Ink Reveal**
+
+Cursor-responsive visual interaction that reveals information progressively. This inspires contextual hints and interactive discovery.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://motionsites.ai\&sz=32)
+
+MotionSites.ai
+
+
+
+Viktor's posts also reveal an important workflow: start with a strong visual reference, customize the object, colours and copy, and then build and refine the actual experience. His November posts describe the workflow and his growing library of 3D website designs.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://xitter.cf\&sz=32)
+
+teapawt+2
+
+
+
+I would borrow these design principles, not copy the individual templates.
+
+**An important research limitation:** the publicly accessible pages do not expose every complete prompt in the catalogue. Some require access through MotionSites Studio or a paid account. I therefore won't pretend to have inspected every prompt. I have based the design direction on the accessible catalogue, individual template descriptions and posts.
+
+### **What the best Rubik's Cube tutorials teach us**
+
+The educational content should be built around established solving methods, rather than invented algorithms.
+
+| Learning resource                                                                                                          | What the application should learn from it                          |
+| -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| [Official Rubik's guides](https://rubiks.com/solve?utm_source=chatgpt.com)                                                 | Beginner accessibility, clear stages and different learning styles |
+| [J Perm](https://www.jperm.net/3x3?utm_source=chatgpt.com)                                                                 | Simple explanations, practical demonstrations and troubleshooting  |
+| [CubeSkills](https://www.cubeskills.com/tutorials/the-beginners-method-for-solving-the-rubiks-cube?utm_source=chatgpt.com) | Structured courses, progression and detailed lesson sequences      |
+| [CubeSkills advanced tutorials](https://www.cubeskills.com/tutorials?utm_source=chatgpt.com)                               | F2L, OLL, PLL and progression towards speedcubing                  |
+| [CFOP trainer](https://www.rolandmeszaros.com/rubik-cfop.html?utm_source=chatgpt.com)                                      | Algorithm practice, scrambling, timing and tracking                |
+
+For example, CubeSkills structures its beginner course into 13 lessons covering cube structure, notation, the first-layer cross, corners, middle layer, last-layer orientation and permutation. Its wider curriculum extends into F2L, OLL, PLL and advanced techniques.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.cubeskills.com\&sz=32)
+
+CubeSkills+1
+
+
+
+J Perm is especially useful for teaching beginners because it explains the layer-by-layer method without requiring them to memorise lots of notation immediately.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.jperm.net\&sz=32)
+
+jperm.net+1
+
+
+
+### **My proposed product**
+
+[Reflective Rubik's Cube on Gradient Background with Multicolored Lights | Deep Dream Generator](https://images.openai.com/static-rsc-4/fGMPS0qBfkxEHSwSa7H0o8AVj5gKcQN5t-YuEA0ojK3OmhbCtQKMUmGQvJihFBMePiTSolERJa2-uTFEE5rshElIuCkRBhj7xpGIrtrlwH6dRifTXzhZTl37UE5DrxgYjfCsTbH8aGpbWTl7adLE0kc9ZSHifqAZjh6FGmawYRQ?purpose=inline)
+
+[deepdreamgenerator.com](https://deepdreamgenerator.com/ddream/t0884mc6z3t?utm_source=chatgpt.com)
+
+# **CUBEVERSE**
+
+An immersive Rubik's Cube learning universe
+
+A premium interactive environment where users can explore, learn, practise, solve and master the Rubik's Cube.
+
+The product should have five distinct identities:
+
+1. **A 3D experience:** A beautiful, physically convincing cube that users can manipulate naturally.
+2. **A personal tutor:** An instructor that teaches concepts step by step, explains mistakes and adapts to the learner.
+3. **A puzzle laboratory:** A place to experiment with algorithms, cube states, individual pieces and rotations.
+4. **A speedcubing academy:** A structured path from first solve to advanced CFOP.
+5. **A game:** Challenges, achievements, missions, streaks and measurable improvement.
+
+The most important design decision is that the cube must be the centrepiece. The interface should support the experience, not compete with it.
+
+## **2. The improved master prompt**
+
+I have made several substantial improvements over the original:
+
+- It instructs the AI to conduct research before designing or coding.
+- It establishes a clear visual direction instead of vaguely requesting better graphics.
+- It specifies a complete curriculum, not just a few solving instructions.
+- It requires an accurate underlying cube engine, rather than a cube that merely looks interactive.
+- It separates the learning experience, practice environment, solver, timer and games into coherent features.
+- It includes implementation, debugging, testing and refinement instructions.
+- It explicitly prevents a common AI-generated application problem: producing an impressive landing page with numerous non-functional buttons and unfinished features.
+
+For technical reliability, I would have Google AI Studio investigate and use **cubing.js** as its primary puzzle-engine foundation. It supports interactive twisty puzzles, standard algorithm notation, transformations and random-state scrambles.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://js.cubing.net\&sz=32)
+
+js.cubing.net+1
+
+&#x20;This is considerably better than asking an AI to invent the mathematics and cube mechanics from scratch.
+
+
+
+# MASTER BUILD PROMPT — CUBEVERSE
+
+## Build an extraordinary, immersive 3D Rubik's Cube learning and speedcubing platform
+
+Act as an elite multidisciplinary product-development team consisting of:
+
+- A world-class creative director and digital experience designer.
+- A senior 3D graphics and WebGL engineer.
+- An expert Three.js and interactive web application developer.
+- A professional Rubik's Cube solver and speedcubing instructor.
+- An educational experience and curriculum designer.
+- A senior frontend architect.
+- A software quality assurance engineer.
+
+Your task is to research, design, architect, develop, test and refine a complete, production-quality interactive web application called **CUBEVERSE**.
+
+This is not a conventional website, a simple Rubik's Cube simulator, or a static educational landing page.
+
+It should be an extraordinary digital learning environment that combines:
+
+1. A sophisticated, interactive 3D Rubik's Cube.
+2. A comprehensive Rubik's Cube learning academy.
+3. An intelligent step-by-step virtual tutor.
+4. A realistic cube manipulation and experimentation laboratory.
+5. A professional speedcubing practice environment.
+6. Interactive challenges, games and achievements.
+7. A beautiful, immersive and highly polished digital experience.
+
+The final application should feel like a carefully designed commercial product developed by an exceptional international product-design and engineering team.
+
+The most important requirements are **visual excellence, functional depth, educational quality, technical accuracy and intuitive interaction.**
+
+Do not sacrifice functionality for appearance, or appearance for functionality.
+
+---
+
+# PART 1 — RESEARCH BEFORE DEVELOPMENT
+
+Before writing code, conduct a serious examination of the following references.
+
+## A. Visual design and creative inspiration
+
+Study:
+
+[https://motionsites.ai/](https://motionsites.ai/)
+
+[https://motionsites.ai/templates/3d](https://motionsites.ai/templates/3d)
+
+[https://x.com/viktoroddy](https://x.com/viktoroddy)
+
+Also examine accessible individual examples from MotionSites, particularly:
+
+- Maren Asteria — immersive 360-degree 3D exploration.
+- Neural Studio — sculptural 3D presentation and scroll-driven movement.
+- Coffee Spiral — cinematic object animation.
+- Exploded Sneaker Slider — layered object visualization.
+- Abyssal Ink Reveal — interactive visual discovery.
+- Glass Keyboard — sophisticated product visualization.
+
+Do not simply copy their layouts.
+
+Study their visual direction, 3D object presentation, lighting, camera movements, transitions, interactions, typography, composition, colour relationships and storytelling.
+
+Identify the principles that make these experiences memorable.
+
+Translate those principles into an original Rubik's Cube learning experience.
+
+## B. Educational research
+
+Study these established resources:
+
+1. Official Rubik's tutorials:\
+   [https://rubiks.com/solve](https://rubiks.com/solve)
+2. J Perm:\
+   [https://jperm.net/3x3](https://jperm.net/3x3)
+3. CubeSkills:\
+   [https://www.cubeskills.com/tutorials](https://www.cubeskills.com/tutorials)
+4. CubeSkills beginner method:\
+   [https://www.cubeskills.com/tutorials/the-beginners-method-for-solving-the-rubiks-cube](https://www.cubeskills.com/tutorials/the-beginners-method-for-solving-the-rubiks-cube)
+5. CFOP trainer:\
+   [https://www.rolandmeszaros.com/rubik-cfop.html](https://www.rolandmeszaros.com/rubik-cfop.html)
+6. World Cube Association:\
+   [https://www.worldcubeassociation.org/regulations.html](https://www.worldcubeassociation.org/regulations.html)
+
+Study their teaching methods, solving techniques, algorithm explanations, instructional sequences, examples, troubleshooting approaches and speedcubing features.
+
+Do not reproduce copyrighted instructional material verbatim. Create original, accurate explanations based on established solving principles.
+
+## C. Technical research
+
+Investigate:
+
+- [https://threejs.org/](https://threejs.org/)
+- [https://react-three-fiber.dev/](https://react-three-fiber.dev/)
+- [https://js.cubing.net/cubing/](https://js.cubing.net/cubing/)
+- [https://github.com/cubing/cubing.js](https://github.com/cubing/cubing.js)
+
+Evaluate the best architecture for implementing an accurate, smooth and responsive 3D Rubik's Cube.
+
+Prefer established, maintained libraries over unnecessarily reinventing complicated puzzle mathematics.
+
+Use cubing.js where appropriate for puzzle state, algorithms, notation, transformations and scrambling.
+
+Use a custom Three.js / React Three Fiber presentation layer if necessary to achieve the desired visual quality and interactions.
+
+The visual representation and the underlying puzzle state must always remain synchronized.
+
+## D. Research deliverable
+
+Before development, establish:
+
+- The application's product architecture.
+- The educational curriculum.
+- The visual design system.
+- The interaction model.
+- The technical architecture.
+- The major application features.
+- The implementation and testing strategy.
+
+Do not spend excessive time presenting research findings instead of building the application. Use the research to make informed implementation decisions.
+
+---
+
+# PART 2 — PRODUCT IDENTITY AND CREATIVE DIRECTION
+
+## Product name
+
+CUBEVERSE
+
+## Product positioning
+
+An immersive digital universe for learning, exploring, practising and mastering the Rubik's Cube.
+
+## Brand personality
+
+- Intelligent.
+- Playful.
+- Sophisticated.
+- Curious.
+- Innovative.
+- Premium.
+- Welcoming.
+- Educational.
+- Engaging.
+
+## Visual direction
+
+Create a distinctive visual identity inspired by the best modern interactive 3D websites, premium educational applications and sophisticated digital products.
+
+Avoid generic AI-generated dashboard aesthetics.
+
+Do not create an ordinary SaaS dashboard with a cube placed in the middle.
+
+The cube itself should be the star of the experience.
+
+### Colour palette
+
+Develop a sophisticated colour system inspired by the traditional Rubik's Cube:
+
+- Deep charcoal or near-black foundations.
+- Vibrant cube colours: red, blue, yellow, green, orange and white.
+- Carefully selected accent colours.
+- Subtle gradients.
+- Tasteful atmospheric lighting.
+- Excellent contrast and readability.
+
+The interface should feel colourful without becoming visually chaotic.
+
+Support both dark and light appearance modes if practical.
+
+### Typography
+
+Use excellent modern typography with clear hierarchy.
+
+Use a distinctive display typeface for major headings and a highly readable sans-serif for instructions, controls and educational content.
+
+### Layout
+
+Create a carefully composed interface with:
+
+- Generous whitespace.
+- Clear visual hierarchy.
+- Consistent alignment.
+- Beautifully balanced proportions.
+- Refined spacing.
+- Minimal unnecessary decoration.
+- Thoughtful responsive behaviour.
+
+Avoid excessive icons, unnecessary borders, generic cards and repetitive containers.
+
+Every interface element should have a purpose.
+
+---
+
+# PART 3 — THE 3D RUBIK'S CUBE EXPERIENCE
+
+This is the most important component of the application.
+
+Build an exceptionally beautiful and functional 3D Rubik's Cube.
+
+It must not be a static illustration or a pre-rendered animation.
+
+## A. Cube appearance
+
+Create a convincing 3D 3×3×3 Rubik's Cube featuring:
+
+- Twenty-six visible cubies surrounding the internal core.
+- Properly rounded cubie edges.
+- Slightly recessed coloured facelets.
+- Realistic plastic materials.
+- Accurate spacing between individual cubies.
+- Subtle surface reflections.
+- High-quality shadows.
+- Sophisticated studio lighting.
+- Smooth animations.
+- Beautiful camera composition.
+
+The cube should have depth, dimensionality and convincing physical presence.
+
+Avoid the appearance of nine flat squares simply drawn onto each face.
+
+Create a high-quality model with attractive proportions and carefully controlled materials.
+
+## B. Camera and manipulation
+
+Users should be able to:
+
+- Rotate the cube freely using mouse or touch.
+- Inspect every face.
+- Zoom in and out.
+- Reset the camera.
+- Select preset viewing angles.
+- Rotate individual faces.
+- Rotate the entire cube.
+- Inspect individual pieces.
+- View the cube from different perspectives.
+
+Implement intuitive drag interactions.
+
+Distinguish between rotating the entire cube and turning an individual face.
+
+Make touch interaction work properly on mobile devices.
+
+## C. Face-turn animations
+
+Every standard cube move must work correctly:
+
+R, R', R2
+
+L, L', L2
+
+U, U', U2
+
+D, D', D2
+
+F, F', F2
+
+B, B', B2
+
+Also support appropriate advanced notation:
+
+- Wide moves.
+- Slice moves.
+- Whole-cube rotations.
+- Move sequences.
+- Algorithm playback.
+
+Animations must be smooth, precise and synchronized with the actual puzzle state.
+
+Do not fake rotations by simply changing the displayed colours.
+
+## D. Cube interaction controls
+
+Provide:
+
+- Scramble.
+- Solve.
+- Undo.
+- Redo.
+- Reset.
+- Random move.
+- Step backward.
+- Step forward.
+- Play.
+- Pause.
+- Animation speed.
+- Move history.
+- Camera reset.
+
+Provide keyboard shortcuts where appropriate.
+
+## E. Cube customization
+
+Allow users to customize:
+
+- Cube colours.
+- Sticker appearance.
+- Cube material.
+- Cube size.
+- Background environment.
+- Lighting.
+- Animation speed.
+- Camera perspective.
+
+Make customization useful without overwhelming the main learning experience.
+
+## F. Advanced visualization
+
+Implement an optional exploded-view mode.
+
+Users should be able to separate the cube into individual layers and inspect:
+
+- Corner pieces.
+- Edge pieces.
+- Centre pieces.
+- The internal structure.
+- Piece orientation.
+- Piece positioning.
+
+Allow users to select an individual piece and highlight it.
+
+Explain why centre pieces establish face colours, why edges have two colours and why corners have three.
+
+Provide a smooth animation when transitioning between normal and exploded views.
+
+---
+
+# PART 4 — THE COMPLETE RUBIK'S CUBE LEARNING ACADEMY
+
+Create a genuinely comprehensive learning curriculum.
+
+Do not limit the educational experience to a few paragraphs and algorithm lists.
+
+Each lesson should contain:
+
+1. A clear learning objective.
+2. A detailed explanation.
+3. A visual demonstration.
+4. An interactive 3D exercise.
+5. Step-by-step instructions.
+6. Common mistakes.
+7. Troubleshooting guidance.
+8. A knowledge check.
+9. A practical exercise.
+10. A lesson completion indicator.
+
+Users should learn by doing, not merely reading.
+
+## COURSE 1 — Understanding the Rubik's Cube
+
+Lessons:
+
+1. Introduction to the Rubik's Cube.
+2. How the cube works.
+3. Understanding the six faces.
+4. Centre pieces.
+5. Edge pieces.
+6. Corner pieces.
+7. Understanding piece orientation.
+8. Understanding cube rotations.
+9. Understanding standard cube notation.
+10. Introduction to algorithms.
+
+Include interactive demonstrations.
+
+Allow users to select different pieces and examine their properties.
+
+## COURSE 2 — Beginner Solving Method
+
+Teach a complete layer-by-layer method.
+
+Organize the curriculum into these stages:
+
+### Stage 1: The White Cross
+
+Teach:
+
+- Identifying white edge pieces.
+- Understanding the second colour of each edge.
+- Aligning edge pieces with matching centres.
+- Creating the white cross.
+- Correcting incorrectly positioned edges.
+
+Include interactive practice for constructing the cross.
+
+### Stage 2: White Corners
+
+Teach:
+
+- Identifying white corner pieces.
+- Understanding their correct positions.
+- Moving corners into position.
+- Inserting corners correctly.
+- Correcting misplaced corners.
+
+### Stage 3: Middle Layer Edges
+
+Teach:
+
+- Identifying edges without the top-layer colour.
+- Matching edge colours with their centres.
+- Inserting edges to the left.
+- Inserting edges to the right.
+- Correcting incorrectly positioned edges.
+
+### Stage 4: Yellow Cross
+
+Teach:
+
+- Understanding the different yellow-edge patterns.
+- Recognizing the dot.
+- Recognizing the L shape.
+- Recognizing the line.
+- Forming the yellow cross.
+
+Explain the required algorithms and demonstrate them visually.
+
+### Stage 5: Yellow Face
+
+Teach how to orient the yellow corners.
+
+Explain the relevant patterns and algorithms.
+
+### Stage 6: Positioning Yellow Corners
+
+Teach how to place the yellow corners in their correct positions.
+
+### Stage 7: Positioning Yellow Edges
+
+Teach how to permute the final edges and complete the cube.
+
+Provide a complete example solve.
+
+IMPORTANT:
+
+All algorithms and instructions must be mathematically correct.
+
+Verify the effects of each algorithm against the actual cube engine.
+
+Never invent algorithms or provide sequences that do not produce the stated result.
+
+## COURSE 3 — Intermediate CFOP
+
+Introduce the CFOP speedcubing method:
+
+1. Cross.
+2. First Two Layers (F2L).
+3. Orientation of the Last Layer (OLL).
+4. Permutation of the Last Layer (PLL).
+
+Teach:
+
+- Efficient cross construction.
+- Intuitive F2L.
+- F2L case recognition.
+- Pairing and insertion.
+- Basic OLL.
+- Two-look OLL.
+- Two-look PLL.
+- Full PLL introduction.
+- Finger tricks.
+- Lookahead.
+- Efficient turning.
+
+Provide detailed demonstrations and practice exercises.
+
+## COURSE 4 — Advanced CFOP
+
+Include:
+
+- Advanced F2L.
+- Full OLL.
+- Full PLL.
+- Advanced cross planning.
+- Advanced lookahead.
+- Recognition techniques.
+- Finger-trick optimization.
+- Efficient algorithm execution.
+- Solve efficiency.
+- Advanced practice strategies.
+
+Provide a searchable algorithm library with case recognition and interactive demonstrations.
+
+## COURSE 5 — Speedcubing Mastery
+
+Teach:
+
+- Improving solve times.
+- Reducing pauses.
+- Improving recognition.
+- Improving turning efficiency.
+- Cross planning.
+- Lookahead.
+- Finger tricks.
+- Consistent execution.
+- Competition preparation.
+- Mental preparation.
+
+Include practical exercises and performance analysis.
+
+## COURSE 6 — Other Cube Variants
+
+Where technically feasible, introduce additional puzzle types:
+
+- 2×2.
+- 4×4.
+- 5×5.
+- Pyraminx.
+- Skewb.
+- Megaminx.
+
+These should be separate expandable learning modules.
+
+Prioritize a complete and reliable 3×3 experience before implementing advanced variants.
+
+---
+
+# PART 5 — THE INTELLIGENT VIRTUAL CUBE TUTOR
+
+Create a dedicated tutoring environment.
+
+This should be one of the most useful features of CUBEVERSE.
+
+The tutor should guide users through solving the cube in real time.
+
+## Tutor functionality
+
+The tutor should:
+
+- Explain the current solving stage.
+- Identify relevant pieces.
+- Highlight the next target piece.
+- Demonstrate the next move.
+- Explain why the move is necessary.
+- Show the resulting cube state.
+- Allow users to repeat the demonstration.
+- Allow users to proceed at their own pace.
+- Detect when the learner has completed a stage.
+- Identify incorrect moves.
+- Offer corrections and hints.
+
+## Teaching interaction
+
+For each instruction, show:
+
+**What you are trying to achieve**
+
+A concise description of the objective.
+
+**What to look for**
+
+Highlight the relevant cube pieces.
+
+**What to do**
+
+Provide the precise movement or algorithm.
+
+**Why it works**
+
+Explain the underlying logic.
+
+**Try it yourself**
+
+Let the user perform the move.
+
+**Check your result**
+
+Validate the resulting cube state.
+
+## Different teaching modes
+
+Provide:
+
+1. Guided mode — the tutor gives detailed instructions.
+2. Practice mode — the learner performs moves independently.
+3. Challenge mode — the learner solves without assistance.
+4. Demonstration mode — the application performs moves automatically.
+5. Explanation mode — the application explains the mathematics and logic.
+
+The tutor should never advance merely because the user clicked Next. Validate the actual cube state whenever the lesson requires a particular result.
+
+---
+
+# PART 6 — ALGORITHM LABORATORY
+
+Create a dedicated interactive algorithm explorer.
+
+Users should be able to enter algorithms using standard notation.
+
+For example:
+
+R U R' U R U2 R'
+
+The application should:
+
+- Parse the notation.
+- Validate the sequence.
+- Display the algorithm.
+- Animate every move.
+- Show the cube before and after.
+- Allow step-by-step playback.
+- Pause and resume.
+- Adjust animation speed.
+- Reverse the algorithm.
+- Repeat the algorithm.
+- Display move count.
+- Explain the notation.
+
+Provide a library of commonly used algorithms.
+
+Organize it into:
+
+- Beginner algorithms.
+- F2L.
+- OLL.
+- PLL.
+- Common triggers.
+- Commutators.
+- Advanced algorithms.
+
+For each algorithm, provide:
+
+- Name.
+- Purpose.
+- Case recognition.
+- Move sequence.
+- Interactive 3D demonstration.
+- Reverse sequence.
+- Practice mode.
+
+Allow users to save favourite algorithms.
+
+---
+
+# PART 7 — CUBE SOLVER AND SCRAMBLE GENERATOR
+
+Create a reliable cube-solving environment.
+
+## Scramble generator
+
+Generate valid, random-state 3×3 scrambles using an established library or algorithm.
+
+Provide:
+
+- New scramble.
+- Scramble history.
+- Copy scramble.
+- Animate scramble.
+- Scramble difficulty or optional challenge settings.
+
+Do not generate arbitrary random move sequences and incorrectly describe them as official competition-quality random-state scrambles.
+
+## Cube solver
+
+Allow users to:
+
+- Scramble a cube.
+- Enter or construct a cube state.
+- Ask the application to solve it.
+- See the solution.
+- Animate the solution.
+- Follow the solution one move at a time.
+- Reverse the solution.
+- Compare different solving approaches.
+
+Validate cube-state legality before attempting to solve.
+
+If the cube state is invalid, explain the issue instead of generating a fabricated solution.
+
+---
+
+# PART 8 — SPEEDCUBING TIMER AND TRAINING
+
+Create a professional speedcubing timer.
+
+Features:
+
+- Spacebar activation.
+- Inspection countdown.
+- Start and stop.
+- Automatic scramble generation.
+- Solve history.
+- Best time.
+- Average of 5.
+- Average of 12.
+- Session statistics.
+- Personal records.
+- Solve deletion.
+- Solve notes.
+- Performance charts.
+
+Provide detailed analytics showing:
+
+- Average solve time.
+- Improvement over time.
+- Personal best.
+- Solve consistency.
+- Session performance.
+- Recent results.
+
+Allow users to practise specific stages of CFOP independently.
+
+Where feasible, support external smart-cube integration through compatible Bluetooth APIs.
+
+Do not make smart-cube connectivity a dependency for the core experience.
+
+---
+
+# PART 9 — INTERACTIVE GAMES AND CHALLENGES
+
+Make learning enjoyable.
+
+Develop several fully functional game modes.
+
+### 1. Solve Your First Cube
+
+A guided challenge that takes a complete beginner from a scrambled cube to a solved cube.
+
+### 2. Algorithm Memory
+
+Display an algorithm and challenge users to memorize and execute it.
+
+### 3. Pattern Recognition
+
+Show different cube patterns and ask users to identify them.
+
+### 4. Beat the Clock
+
+Challenge users to complete a task within a time limit.
+
+### 5. Move Challenge
+
+Challenge users to solve a particular state using a limited number of moves.
+
+### 6. Daily Cube Challenge
+
+Generate a daily puzzle and track completion.
+
+### 7. Cube Anatomy Challenge
+
+Ask users to identify corners, edges, centres and piece positions.
+
+### 8. Algorithm Trainer
+
+Present algorithm cases and test recognition and execution.
+
+### 9. Mistake Detection
+
+Present incorrectly positioned pieces and ask users to diagnose the problem.
+
+### 10. Free Exploration
+
+Allow users to experiment freely with the cube.
+
+Every game should have proper rules, working mechanics, scoring and completion feedback.
+
+---
+
+# PART 10 — PERSONAL PROGRESS AND GAMIFICATION
+
+Build a meaningful progression system.
+
+Include:
+
+- Learning paths.
+- Course completion.
+- Lesson completion.
+- XP points.
+- Achievements.
+- Daily challenges.
+- Learning streaks.
+- Personal goals.
+- Performance statistics.
+- Practice history.
+- Skill levels.
+
+Example achievement categories:
+
+- First Move.
+- First White Cross.
+- First Layer Complete.
+- First Full Solve.
+- Ten Solves.
+- First Sub-Three-Minute Solve.
+- First Sub-One-Minute Solve.
+- CFOP Explorer.
+- Algorithm Master.
+
+Make achievements reflect actual accomplishments.
+
+Persist user progress locally, with an architecture that can support account synchronization later.
+
+Do not make account creation mandatory for basic use.
+
+---
+
+# PART 11 — APPLICATION STRUCTURE AND NAVIGATION
+
+Create a cohesive application with intuitive navigation.
+
+Suggested primary sections:
+
+1. Home.
+2. Learn.
+3. 3D Cube.
+4. Tutor.
+5. Algorithms.
+6. Solver.
+7. Timer.
+8. Games.
+9. Progress.
+10. Settings.
+
+## Home screen
+
+The home screen should be visually impressive without becoming cluttered.
+
+Include:
+
+- A beautiful interactive 3D cube.
+- A prominent Continue Learning action.
+- Current learning progress.
+- Recommended next lesson.
+- Daily challenge.
+- Recent activity.
+- Quick access to the cube laboratory.
+- Personal performance summary.
+
+Use an engaging but restrained layout.
+
+## Learning screen
+
+Provide a structured course library.
+
+Users should be able to understand:
+
+- What they are learning.
+- What they have completed.
+- What comes next.
+- What skills they will acquire.
+
+## Main workspace
+
+The main cube workspace should prioritize the 3D cube.
+
+Keep controls and instructional content accessible without obstructing the cube.
+
+Use a well-designed contextual control panel.
+
+Do not crowd the 3D environment with unnecessary interface elements.
+
+---
+
+# PART 12 — MOTION DESIGN AND MICRO-INTERACTIONS
+
+This is a major visual priority.
+
+Study the cinematic and interactive motion principles of MotionSites and adapt them intelligently.
+
+Implement:
+
+- Smooth cube rotation.
+- Beautiful face-turn animations.
+- Animated piece highlighting.
+- Subtle depth effects.
+- Smooth page transitions.
+- Elegant panel transitions.
+- Contextual hover effects.
+- Animated progress indicators.
+- Refined button feedback.
+- Smooth lesson transitions.
+- Carefully timed success animations.
+
+Use motion to communicate meaning.
+
+For example:
+
+When teaching the white cross, the four relevant edge pieces should be highlighted and demonstrated.
+
+When explaining F2L, the corner and corresponding edge should be visually identified, paired and inserted.
+
+When teaching the last layer, the application should clearly show how the algorithm changes the orientation or position of pieces.
+
+Avoid excessive animations that make the application slow or distract from learning.
+
+Respect reduced-motion accessibility preferences.
+
+---
+
+# PART 13 — TECHNICAL ARCHITECTURE
+
+Use an appropriate modern web technology stack.
+
+Preferred approach:
+
+- React.
+- TypeScript.
+- Vite.
+- Three.js.
+- React Three Fiber where appropriate.
+- Drei where useful.
+- cubing.js for established puzzle functionality.
+- Framer Motion or an equivalent animation library.
+- Tailwind CSS or an equally suitable styling system.
+
+Choose the architecture based on actual compatibility with the Google AI Studio development environment.
+
+## Engineering requirements
+
+1. Use modular, maintainable components.
+2. Separate cube state from visual presentation.
+3. Avoid duplicated sources of truth.
+4. Keep lesson data separate from rendering logic.
+5. Keep algorithms in structured, testable data.
+6. Implement proper error handling.
+7. Avoid unnecessary dependencies.
+8. Optimize rendering performance.
+9. Implement responsive layouts.
+10. Ensure controls work on touch devices.
+11. Persist important settings and progress.
+12. Provide useful loading and empty states.
+
+Use a single authoritative puzzle state.
+
+Never allow the rendered cube and the solver's internal state to diverge.
+
+If using a custom 3D cube renderer, implement and test the mapping between the puzzle engine and cubie transforms carefully.
+
+---
+
+# PART 14 — EDUCATIONAL ACCURACY AND QUALITY CONTROL
+
+Correctness is non-negotiable.
+
+Use established solving methods and standard cube notation.
+
+Follow the relevant World Cube Association notation conventions.
+
+Test algorithms against actual cube states.
+
+Implement automated tests for:
+
+- All six basic face moves.
+- Clockwise and counterclockwise moves.
+- Double turns.
+- Inverse moves.
+- Four consecutive quarter turns returning to the original state.
+- Move sequence inverses.
+- Scramble generation.
+- Solved-state detection.
+- Cube-state validation.
+- Algorithm playback.
+- Undo and redo.
+- Solver output.
+
+Test that every lesson's stated objective matches the actual resulting cube state.
+
+Never use fake success messages.
+
+Never display a solved cube while the underlying cube state is unsolved.
+
+Never provide made-up statistics or progress information.
+
+---
+
+# PART 15 — PERFORMANCE, ACCESSIBILITY AND RESPONSIVENESS
+
+The application must work well on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Mobile phones.
+
+Prioritize desktop for the most expansive 3D experience, but ensure the mobile interface remains genuinely usable.
+
+Implement:
+
+- Responsive cube sizing.
+- Adaptive control layouts.
+- Touch-friendly controls.
+- Keyboard accessibility.
+- Visible focus states.
+- Accessible labels.
+- Readable text.
+- Sufficient colour contrast.
+- Reduced-motion support.
+- Graceful handling of WebGL limitations.
+
+Optimize the 3D experience for smooth performance.
+
+Avoid unnecessarily heavy textures, models and effects.
+
+Provide a graceful fallback if advanced graphics are unavailable.
+
+---
+
+# PART 16 — IMPLEMENTATION STRATEGY
+
+Do not attempt to create a superficial version of every feature at once.
+
+Build the application in carefully planned stages.
+
+### Phase 1 — Foundation
+
+Establish the application architecture, design system, navigation and core layout.
+
+### Phase 2 — 3D cube
+
+Implement the accurate interactive cube, camera controls, face turns, animations and state management.
+
+### Phase 3 — Beginner learning academy
+
+Implement the complete beginner course with validated lessons, explanations and interactive exercises.
+
+### Phase 4 — Virtual tutor
+
+Implement guided instruction, piece highlighting, move demonstrations and state validation.
+
+### Phase 5 — Algorithm laboratory
+
+Implement algorithm parsing, playback, reversal and algorithm collections.
+
+### Phase 6 — Solver and scramble
+
+Implement cube-state validation, random-state scrambles and solution playback.
+
+### Phase 7 — Timer and speedcubing
+
+Implement timing, statistics, practice sessions and performance analytics.
+
+### Phase 8 — Games and progression
+
+Implement challenges, achievements, XP and progress persistence.
+
+### Phase 9 — Visual refinement
+
+Refine the lighting, materials, typography, transitions, layouts, animations and responsive behaviour.
+
+### Phase 10 — Quality assurance
+
+Test the entire application, fix bugs, remove unfinished features and verify all critical interactions.
+
+At every stage, preserve a working application.
+
+---
+
+# PART 17 — FINAL ACCEPTANCE CRITERIA
+
+The project is not complete simply because it renders successfully.
+
+It must satisfy the following requirements.
+
+## Visual quality
+
+- The application looks professionally designed.
+- The cube is visually impressive.
+- The 3D environment feels polished.
+- Typography and spacing are excellent.
+- Animations are smooth and purposeful.
+- The interface is intuitive.
+- Mobile layouts work correctly.
+
+## Functional quality
+
+- Cube manipulation works.
+- All basic moves are accurate.
+- Algorithms execute correctly.
+- Scrambling works.
+- Solving works for valid states.
+- Undo and redo work.
+- The tutor responds to actual cube states.
+- Lessons are interactive.
+- Timer functions correctly.
+- Games are playable.
+- Progress persists.
+
+## Educational quality
+
+- The beginner curriculum is complete.
+- Instructions are understandable.
+- Algorithms are correct.
+- Exercises have meaningful feedback.
+- Common mistakes are explained.
+- Intermediate and advanced learning paths are properly structured.
+
+## Engineering quality
+
+- No major console errors.
+- No broken navigation.
+- No dead buttons.
+- No fabricated functionality.
+- No inconsistent cube states.
+- No placeholder content presented as finished functionality.
+- No unnecessary performance problems.
+
+---
+
+# PART 18 — HOW YOU SHOULD WORK
+
+I want you to act as an autonomous senior development team.
+
+Do not simply return a product specification, design proposal, wireframe or tutorial explaining how to build the application.
+
+**Actually build the application.**
+
+Make sensible design and technical decisions independently.
+
+Do not repeatedly interrupt development to ask me questions about minor implementation details.
+
+When a feature is technically challenging, investigate appropriate libraries and alternative implementations rather than silently omitting it.
+
+When a feature cannot be implemented reliably, explain the limitation and provide the best working alternative.
+
+Do not create dozens of superficial features at the expense of a few excellent ones.
+
+Prioritize complete, deeply implemented functionality.
+
+After implementing the first working version:
+
+1. Run the application.
+2. Inspect the actual rendered interface.
+3. Test the 3D cube.
+4. Test the learning exercises.
+5. Test the algorithms.
+6. Test the navigation.
+7. Test responsiveness.
+8. Identify visual and functional weaknesses.
+9. Fix them.
+10. Repeat the refinement process.
+
+Pay particular attention to the quality of the first impression, the 3D cube experience and the beginner learning journey.
+
+If the environment supports browser previews, use them to inspect the actual application rather than assuming the code looks correct.
+
+Do not stop after creating the landing page.
+
+Do not stop after implementing a static cube.
+
+Do not stop after building the first lesson.
+
+Continue until the core product is genuinely usable.
+
+## THE FINAL VISION
+
+Imagine combining the visual sophistication of an award-winning interactive 3D website, the educational structure of a premium online academy, the precision of a professional speedcubing tool and the engaging experience of a beautifully developed puzzle game.
+
+That is what CUBEVERSE should become.
+
+It should be an application that makes someone who has never solved a Rubik's Cube feel excited to learn, gives an intermediate solver a reason to keep practising, and provides an experienced cuber with useful tools to improve.
+
+**Build something extraordinary. Make it beautiful. Make it accurate. Make it genuinely useful. Make every important interaction work.**
+
+Begin with research and architecture, then proceed directly into implementation and continuous refinement.
+
+## **3. How to run this in Google AI Studio**
+
+I recommend using the following workflow rather than pasting the prompt and accepting the first result.
+
+[Vibe Code Your Next AI-powered App in Google AI Studio](https://images.openai.com/static-rsc-4/cNnwx7_Na7fWmDR5Z9YCEk21x3mBHE1IgVK0i148N9Vg-5a3NQ--Uf4InKBoSPK0AIfAhIdA-Wnj-xKDvH_0JQonp0FO1kBPm4TqKY39vCLgHcZ7dUN7hNQWkWs8R2KvwHceL0JYnsHEBurN--wlKXV7MQnalSc2xt0hKp6ps6k?purpose=inline)
+
+**Step 1 — Open Google AI Studio**
+
+[Open Google AI Studio](https://aistudio.google.com/?utm_source=chatgpt.com) and enter Build mode.
+
+[إنشاء تطبيقات Android أصلية في Google AI Studio  |  Android Developers' Blog](https://images.openai.com/static-rsc-4/HgqPntxanZYzoENBgv6nMuXqMAICBOYGasAlYf4PVwlwOwoTgmouBmcu66D_HUAcyC8uh5aj0X73u1OS6z2-5cT1T97xVSwZkL9Gn108SlBwf-LlOXMbKCbMzON95KEDhOHaAv756_rvUvfds48INO5UYMvjQJ3WhQIKKdmRYyY?purpose=inline)
+
+**Step 2 — Paste the master prompt**
+
+Give the coding agent the entire prompt. Allow it to research, establish the architecture and begin implementation.
+
+[【Google AI Studio】時短クッキング No.21：くるくる回し放題の3Dルービックキューブ｜rorosuke](https://images.openai.com/static-rsc-4/lWF-px-hxxYh80Vsf959pfpLf_vKSi3wuBgq8eKvocl_QzA_TD-CiqcgcPr57w3VHTMCVyFVPA75CTwQPYNiDUOV2KKEOV177ZPsCoEb3yuymWcIV8XaAW5A2XiRuRqJ0Y4CPuU9i9vGGdkr-CrBrTvsj3975C8Ti9S5vxgzW-E?purpose=inline)
+
+**Step 3 — Prioritize the core experience**
+
+First verify that the 3D cube, face turns, cube state and beginner lessons work correctly. These are the foundation of everything else.
+
+[Education web app by Nizam on Dribbble](https://images.openai.com/static-rsc-4/k-A95Jc7uAcBNgqq1Zt0nsDgRph_PJezw7WjwNrW_U6fHqszpcLZa7TeEcY5s8JOM15adkOQKBv708r_vZDG36sh8tMApspEs9zVfBC1v4xz18VRJlrDbrLFX7_Xih-lYOvb3S1hsoPX9VWDwPjuHsU1JYV5qAlGXXsREzkiBVo?purpose=inline)
+
+**Step 4 — Refine and expand**
+
+Use the follow-up instructions below to improve the actual implementation, rather than repeatedly regenerating the whole application.
+
+## **4. Follow-up prompts for improving the application**
+
+These are important. A strong first generation is only the starting point.
+
+**A. Visual quality audit**
+
+Use after the initial application has been generated.
+
+Conduct a comprehensive visual design audit of the entire application. Compare the actual rendered experience against the quality of premium interactive 3D websites and award-winning digital products. Identify weaknesses in composition, typography, spacing, colour, 3D materials, lighting, animations and interaction design. Improve the existing implementation directly. Do not merely describe improvements. Preserve working functionality.
+
+&#x20;Copy prompt
+
+**B. 3D graphics enhancement**
+
+Use after the cube is functional.
+
+Focus exclusively on elevating the 3D Rubik's Cube experience. Improve geometry, rounded edges, facelet depth, material realism, lighting, shadows, reflections, camera movement, interaction responsiveness and animation quality. Make the cube feel like a premium physical object. Introduce beautiful exploded views and interactive piece inspection. Do not compromise cube-state accuracy or performance.
+
+&#x20;Copy prompt
+
+**C. Educational depth enhancement**
+
+Use after the beginner course is implemented.
+
+Audit the entire learning academy. Identify missing explanations, insufficient exercises, confusing instructions, incorrect algorithms and incomplete learning stages. Expand each lesson with detailed but accessible explanations, interactive demonstrations, practical exercises, mistake detection and meaningful assessments. Ensure all instructional claims are validated against the actual cube engine.
+
+&#x20;Copy prompt
+
+**D. Complete functionality audit**
+
+Use before considering the project finished.
+
+Act as an independent senior QA engineer. Test every navigation item, button, control, algorithm, cube movement, lesson, challenge, timer, persistence mechanism and responsive layout. Identify broken, incomplete or simulated features. Fix them directly. Run automated tests where possible. Do not claim a feature works unless you have verified it.
+
+&#x20;Copy prompt
+
+## **5. My most important recommendation**
+
+Don't let Google AI Studio spend all its effort producing an impressive homepage.
+
+The real test is whether a complete beginner can open CUBEVERSE, interact with a scrambled cube, understand what the pieces are, follow the tutor and successfully solve their first Rubik's Cube.
+
+If it can do that beautifully, accurately and intuitively, you have something genuinely valuable.
+
+The advanced CFOP training, speedcubing analytics, games and other puzzle types can then turn it into a much bigger product.
+
+**Build a brilliant learning experience first, then make it extraordinary.**

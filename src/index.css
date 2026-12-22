@@ -1,0 +1,220 @@
+/* CUBEVERSE Stylesheet — Built by MULWA */
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "M PLUS Rounded 1c", system-ui, sans-serif;
+  --font-sans: "Zen Maru Gothic", system-ui, sans-serif;
+  --font-mono: "Azeret Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FFFDF7;
+    color: #1A2238;
+  }
+
+  .dark body {
+    background-color: #151A30;
+    color: #FFFDF7;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.025em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Playful flat tactile button physics — ZERO drop shadows */
+.toy-btn {
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+.toy-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+.toy-btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.97);
+}
+
+/* Friendly rounded card hover — zero drop shadow */
+.bento-card {
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), border-color 150ms ease, background-color 150ms ease;
+}
+.bento-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Gentle kawaii mascot bounce */
+@keyframes cv-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+.cv-float {
+  animation: cv-float 3.2s ease-in-out infinite;
+}
+
+/* Playful sticker tilt */
+@keyframes cv-wiggle {
+  0%, 100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+.cv-wiggle {
+  animation: cv-wiggle 3.8s ease-in-out infinite;
+}
+
+/* Flat confetti drop */
+@keyframes cv-confetti-fall {
+  0% {
+    transform: translateY(-10px) rotate(0deg);
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(96vh) rotate(540deg);
+    opacity: 0;
+  }
+}
+.cv-confetti-piece {
+  animation-name: cv-confetti-fall;
+  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  animation-fill-mode: forwards;
+}
+
+/* Theme-consistent flat kawaii cube loader */
+@keyframes cv-tile-wave {
+  0%, 100% {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+  45% {
+    transform: scale(0.84) translateY(-3px);
+    opacity: 0.72;
+  }
+}
+.cv-tile-wave {
+  animation: cv-tile-wave 1.05s ease-in-out infinite;
+}
+
+@keyframes cv-loader-bob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+.cv-loader-bob {
+  animation: cv-loader-bob 1.5s ease-in-out infinite;
+}
+
+/* Playful pastel graph-paper stage backdrop (zero drop shadows) */
+.cv-stage-bg {
+  background-color: #FFF5E4;
+  background-image:
+    linear-gradient(to right, rgba(255, 107, 157, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.11) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+.dark .cv-stage-bg {
+  background-color: #1C2340;
+  background-image:
+    linear-gradient(to right, rgba(255, 107, 157, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.1) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Colorful minimalist confetti dot wallpaper */
+.cv-canvas-dots {
+  background-image:
+    radial-gradient(rgba(255, 107, 157, 0.16) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(56, 189, 248, 0.16) 1.5px, transparent 1.5px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+.dark .cv-canvas-dots {
+  background-image:
+    radial-gradient(rgba(250, 204, 21, 0.1) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(167, 139, 250, 0.12) 1.5px, transparent 1.5px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Clean rounded scrollbars (only on window when page exceeds viewport height) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 107, 157, 0.4);
+  border-radius: 999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(167, 139, 250, 0.45);
+}
+
+/* Playful rounded tactile sliders */
+input[type="range"].cv-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 999px;
+  outline: none;
+}
+input[type="range"].cv-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #FF6B9D;
+  cursor: pointer;
+  border: 2.5px solid #1A2238;
+  transition: transform 120ms ease;
+}
+.dark input[type="range"].cv-slider::-webkit-slider-thumb {
+  border-color: #FFFDF7;
+}
+input[type="range"].cv-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.14);
+}
+input[type="range"].cv-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #FF6B9D;
+  cursor: pointer;
+  border: 2.5px solid #1A2238;
+}

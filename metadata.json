@@ -1,0 +1,6 @@
+{
+  "name": "CUBEVERSE",
+  "description": "An immersive 3D Rubik's Cube learning universe combining a studio-rendered interactive cube, structured academy, live virtual tutor, algorithm laboratory, stage-by-stage solver, speedcubing timer, and interactive puzzle challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
